@@ -1,0 +1,34 @@
+/**
+ * Keep folder links in a traditional bordered list, with visible hover and focus cues.
+ * Copyright John Upchurch
+ * Licensed under MIT. Retain copyright and license notices.
+ */
+.joup-folder-picker .joup-folder-contents {
+    height: 260px;
+    overflow: auto;
+    margin: 0;
+    padding: 4px;
+    border: 1px solid #8c8f94;
+    background: #fff;
+    list-style: none;
+}
+.joup-folder-picker .joup-folder-contents li {
+    margin: 0;
+}
+.joup-folder-picker .joup-folder-link {
+    color: #2271b1;
+    cursor: pointer;
+    text-decoration: none;
+}
+.joup-folder-picker .joup-folder-contents .joup-folder-link {
+    display: block;
+    padding: 4px 8px;
+}
+.joup-folder-picker .joup-folder-link:hover,
+.joup-folder-picker .joup-folder-link:focus {
+    text-decoration: underline;
+}
+.joup-folder-picker .joup-folder-contents .joup-folder-link:hover,
+.joup-folder-picker .joup-folder-contents .joup-folder-link:focus {
+    background: #f0f0f1;
+}

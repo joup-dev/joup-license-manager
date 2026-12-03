@@ -1,0 +1,22 @@
+/**
+ * Cover the empty private-key display until an administrator explicitly reveals it.
+ * Copyright John Upchurch
+ * Licensed under MIT. Retain copyright and license notices.
+ */
+.joup-private-key { position: relative; }
+.joup-private-key-cover {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    background: #f0f0f1;
+    color: #2c3338;
+    border: 1px solid #8c8f94;
+    cursor: pointer;
+}
+.joup-private-key-cover[hidden] { display: none; }
+.joup-private-key-cover:focus-visible { outline: 2px solid #2271b1; outline-offset: 2px; }
